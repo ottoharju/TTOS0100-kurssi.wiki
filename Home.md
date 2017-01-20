@@ -2,7 +2,7 @@
 # TTOS0100 Harju
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](https://www.google.fi/search?q=architecture+drawings&client=firefox-b-ab&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwiwi6ersNDRAhVJEiwKHe5zC54QsAQIGg&biw=1680&bih=941#imgrc=G0BlAoctOVTBOM%3A)
 
 
 ### Tiedot
