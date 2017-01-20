@@ -2,7 +2,7 @@
 # TTOS0100 Harju
 
 
-![](https://www.google.fi/search?q=architecture+drawings&client=firefox-b-ab&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwiwi6ersNDRAhVJEiwKHe5zC54QsAQIGg&biw=1680&bih=941#imgrc=G0BlAoctOVTBOM%3A)
+![](https://www.google.fi/search?q=architecture+drawings&client=firefox-b-ab&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwiwi6ersNDRAhVJEiwKHe5zC54QsAQIGg&biw=1680&bih=941#tbs=isz:m&tbm=isch&q=jet+fighter+draw&imgrc=gm7Mn2MPQ2VvmM%3A)
 
 
 ### Tiedot
