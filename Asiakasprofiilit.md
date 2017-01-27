@@ -75,7 +75,7 @@ Käytössä yleensä kannettava tietokone (PC)
 
 # Asiakasprofiili 4
 
-![]()
+![](https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg = 250x250)
 
 ### Persoona
 
