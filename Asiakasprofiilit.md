@@ -1,7 +1,7 @@
 
 # Asiakasprofiili 1
 
-![](https://cdn.pixabay.com/photo/2013/07/13/11/34/owl-158416_960_720.png)
+![](https://cdn.pixabay.com/photo/2012/05/07/01/54/owl-47526_960_720.png)
 
   * Jarno Purnu
   * Jarno on 28 vuotias tradenomi. 
@@ -25,25 +25,24 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 # Asiakasprofiili 2
 
-![]()
+![](https://cdn.pixabay.com/photo/2013/07/13/13/18/man-160788_960_720.png)
 
 ## Persoona
 
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+  * Tuomas Tamminen
+  * Tuomas on 36-vuotias lehtori Jyväskylän ammattikorkeakoulussa.
 
-  * Arvo: Avoin etsijä
+  * Arvo: 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-yrittäjä
+
 
 
 
 ### Välineet ja vehkeet:
 
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+
 
 
 
