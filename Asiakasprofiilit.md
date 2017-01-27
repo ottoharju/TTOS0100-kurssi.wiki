@@ -1,7 +1,7 @@
 
 # Asiakasprofiili 1
 
-![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
+![]()
 
   * Jarno Purnu
   * Jarno on 28 vuotias tradenomi. 
@@ -25,7 +25,7 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 # Asiakasprofiili 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![]()
 
 ## Persoona
 
@@ -50,7 +50,7 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 # Asiakasprofiili 3
 
-![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+![]()
 
 ### Persoona
 
@@ -75,7 +75,7 @@ Käytössä yleensä kannettava tietokone (PC)
 
 # Asiakasprofiili 4
 
-![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
+![]()
 
 ### Persoona
 
@@ -98,7 +98,7 @@ Vehkeet kunnossa!
 
 # Asiakasprofiili 5
 
-![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
+![]()
 
 ### Persoona
 
@@ -119,7 +119,7 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 # Asiakasprofiili 6
 
-![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
+![]()
 
 ### Persoona
 
