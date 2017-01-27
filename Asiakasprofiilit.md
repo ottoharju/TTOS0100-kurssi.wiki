@@ -1,7 +1,7 @@
 
 # Asiakasprofiili 1
 
-![]()
+![](https://cdn.pixabay.com/photo/2013/07/13/11/34/owl-158416_960_720.png)
 
   * Jarno Purnu
   * Jarno on 28 vuotias tradenomi. 
@@ -99,7 +99,7 @@ Vehkeet kunnossa!
 
 # Asiakasprofiili 5
 
-![]()
+![](https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png)
 
 ### Persoona
 
