@@ -1,13 +1,5 @@
-## Persoona esimerkit:
 
-Osan profiilihahmoista määritteli [Juha Hautanen](https://www.linkedin.com/in/juhahautanen)
-Kiitoksia! 
-
-Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittelun tukena.
-
-
-
-# Persoona 1
+# Asiakasprofiili 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
@@ -31,7 +23,7 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 
 
-# Persoona 2
+# Asiakasprofiili 2
 
 ![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
 
@@ -56,7 +48,7 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 
 
-# Persoona 3
+# Asiakasprofiili 3
 
 ![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
 
@@ -81,7 +73,7 @@ Viranomainen
 
 Käytössä yleensä kannettava tietokone (PC)
 
-# Persoona 4
+# Asiakasprofiili 4
 
 ![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
 
@@ -104,7 +96,7 @@ Mahdollinen PetCapsule-asiakas
 
 Vehkeet kunnossa!
 
-# Persoona 5
+# Asiakasprofiili 5
 
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
@@ -125,7 +117,7 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 ### Välineet ja vehkeet:
 
-# Persoona 6
+# Asiakasprofiili 6
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 
@@ -142,64 +134,3 @@ Mahdollinen Pet Capsule-käyttäjä
 ### Välineet ja vehkeet:
 
 HoundDog-tutkapanta ja puhelin aplikaatio (Android)
-
-# Persoona 7
-
-![](https://openclipart.org/image/300px/svg_to_png/222252/feels.png&disposition=attachment)
-
-### Persoona
-
-Mauri "Sad Frog" L****n 
-
-Mauri on 29-vuotias tilastotieteen ja psykologian opiskelija, jonka opinnot ovat jääneet taka-alalle. Elämään on tullut "haastetta" liittymällä osaksi monikansallista "Ases of spaces"-krakkeri ryhmää. Tilatut hyökkäykset kuuluvat Maurin toimenkuvaan.
-
-Arvo: Jos joku maksaa niin tämä poika jaksaa..
-
-### Ryhmä/segmentti:
-
-Pet Capsule-palvelun väärinkäyttäjä
-
-### Välineet ja vehkeet:
-
-I am Avatar!!
-
-# Persoona 8
-
-![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
-
-### Persoona
-
-Jamppa K. Ukka  
-
-Jamppa on 41-vuotias kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Myrkytyksen seurauksena hän joutui vuodelepoon kuukauden ajaksi (sairaalaan). Juuri nyt Jamppa ei pysyt käyttämään kun oikeaa vasenta kättään, muuten kroppa on turta.
-Jampalla on kotonaan viisi frettiä. (Rambo, Jambo, Sampo, Mambo ja Touko), joita pitää hoitaa päivittäin. Jamppa on saanut avukseen naapurin Jaskan, joka käy päivittäin hoitamassa otukset.  
-
-Arvo: Elämässä tärkeää ovat ystävät ja eläimet
-
-### Ryhmä/segmentti:
-
-Pet Capsule-palvelun käyttäjä 
-
-### Välineet ja vehkeet:
-
-Jamppa pysyy käyttämään iPadiä, joka on vuoteen vieressä
-
-# Persoona 9
-
-![](https://openclipart.org/image/300px/svg_to_png/81991/knitting-granny.png&disposition=attachment)
-
-### Persoona
-
-Eliisa Avanto
-
-Eliisa on 85-vuotias vanharouva, joka harrastaa kudontaa. Eliisa oli nuoruudessaan töissä Berliinin eläintarhassa, josta hänelle jäi into huolehtia eläimistä. Lastenlapset tuovat usein otuksiaan Eliisan luo hoitoon, koska hänelle siitä on pelkästään iloa. Lapset ovat kuitenkin hieman huolestuneita, mitä otuksille ja Eliisalle kuuluu. Eliisa itse ei perusta liian hienoista välineistä, mutta pitää esim. videopuhelua mukavana ajatuksena (kunhan hän itse saa päättää!)
-
-Arvo: Jänikset maailman kartalle!
-
-### Ryhmä/segmentti:
-
-Pet Capsule-palvelun käyttäjä ? 
-
-### Välineet ja vehkeet:
-
-Eliisa voi osallistua videopuheluun, kunhan se on riittävän yksinkertaista
