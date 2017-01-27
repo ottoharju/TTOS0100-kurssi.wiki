@@ -40,7 +40,8 @@
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmäkuva (Stakeholder map)(https://i.imgur.com/yAEup8Z.png)
+
 
 
 
