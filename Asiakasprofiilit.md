@@ -76,7 +76,7 @@ Käytössä yleensä kannettava tietokone (PC)
 # Asiakasprofiili 4
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg)
-<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg" align="left" height="48" width="48" ></a>
+<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg" align="left" height="200" width="200" ></a>
 
 ### Persoona
 
