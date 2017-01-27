@@ -50,7 +50,7 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 # Asiakasprofiili 3
 
-![]()
+![](http://maxpixel.freegreatpicture.com/static/photo/1x/Adult-Character-Cartoon-Business-Businessman-1260380.jpg)
 
 ### Persoona
 
