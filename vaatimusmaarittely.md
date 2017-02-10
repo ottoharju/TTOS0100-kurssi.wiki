@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Tilaaja on ilmoittanut haluavansa järjestelmäkokonaisuuden, joka toimii opinnäytetyön arvostelutyökaluna.
+Tilaaja (Karo Saharinen) on ilmoittanut haluavansa järjestelmäkokonaisuuden, joka toimii opinnäytetyön arvostelutyökaluna.
 
 
 
@@ -55,8 +55,7 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 ## Asiakaspolku (Customer Journey)
 
-
-
+<img src="asiakaspolku.png" width="200px" />
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
