@@ -19,11 +19,16 @@
 
 ## Johdatus
 
+Tilaaja on ilmoittanut haluavansa järjestelmäkokonaisuuden, joka toimii opinnäytetyön arvostelutyökaluna.
 
 
 
 ### Palvelukuvaus
 
+Tämä järjestelmä toimii netissä ja on opiskelijan ja muiden toimihenkilöiden käytettävissä helposti.
+Opiskelija ilmoittaa järjestelmään ehdotuksen opinnäytetyöstään, johon koulutusvastaava reagoi joko hyväksymällä 
+tai hylkäämällä aiheen. Tämä toistuu kunnes opiskelijan ehdotus menee läpi koulutusvastaavan puolesta, jolloin järjestelmä lähettää opinnäytetyön aiheen eteenpäin kahdelle ohjaajalle, joista pääohjaaja käy läpi ja antaa vinkkejä 
+opiskelijan työhön, joka tarkoittaa opiskelijan ja 1. ohjaajan yhteistyötä lähes lopulliseen opinnäytetyön valmistumiseen asti. Tässä vaiheessa 2. ohjaaja lukee työn läpi ja antaa omat korjausehdotuksensa, joiden perusteella opiskelija hioo opinnäytetyönsä niin täydelliseksi, että sen voi lähettää arvioitavaksi. Järjestelmä lähettää linkin jokaiselle arvioijalle, jotka arvioivat työn täyttämällän järjestelmän lomakkeen, jonka jälkeen järjestelmä lähettää lopullisen arvioinnin eteenpäin.
 
 
 ### Vaatimusmäärittelytyön tilaaja
