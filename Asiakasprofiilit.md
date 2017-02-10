@@ -4,9 +4,9 @@
 
 <img src="https://cdn.pixabay.com/photo/2012/05/07/01/54/owl-47526_960_720.png" width="200px" />
 
-  * Jarno Purnu
-  * Jarno on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
+  * Tero Teräväinen
+  * Tero on 25-vuotias rakennusinsinööri. 
+  * Hän valmistui JAMKista pari vuotta sitten. Tällä hetkellä
 projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
 Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
 Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
@@ -124,7 +124,7 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 # Asiakasprofiili 6
 
-<img src="https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png" width="200px" />
+<img src="" width="200px" />
 
 ### Persoona
 
