@@ -5,11 +5,8 @@
 <img src="https://cdn.pixabay.com/photo/2012/05/07/01/54/owl-47526_960_720.png" width="200px" />
 
   * Tero Teräväinen
-  * Tero on 25-vuotias rakennusinsinööri. 
-  * Hän valmistui JAMKista pari vuotta sitten. Tällä hetkellä
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Tero on 25-vuotias insinööriopiskelija. 
+  * Hän opiskelee JAMKissa rakennusinsinööriksi. Tällä hetkellä Tero on työharjottelussa YIT:llä ja työstää samalla opinnäytetyötään. Rivitaloasunnossa  Keljossa puolisonsa Mian kanssa kanssa asuva Tero on monipuolinen liikkuja, joka tykkää erityisesti juoksusta.
 
   * Arvo: Uskalikot, vaikuttajat
 
@@ -20,7 +17,7 @@ Mahdollinen asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Tero käyttää työssään monipuolisia rakennustyövälineitä. Kotona Terolla on Smart
 
 
 
