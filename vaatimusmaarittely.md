@@ -40,7 +40,8 @@ opiskelijan työhön, joka tarkoittaa opiskelijan ja 1. ohjaajan yhteistyötä l
 
 ## Asiakastarina
 
-
+Ohjaaja 1
+Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan tarve opinnäytetyön ohjaajaksi. Viestin ohessa löytyy lisätietoa esimerkiksi siitä kenen opinnäytetyötä ohjataan ja opinnäytetyön aihe.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
