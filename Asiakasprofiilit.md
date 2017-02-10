@@ -26,7 +26,8 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 # Asiakasprofiili 2
 
-![](https://cdn.pixabay.com/photo/2013/07/13/13/18/man-160788_960_720.png)
+
+<img src="https://cdn.pixabay.com/photo/2013/07/13/13/18/man-160788_960_720.png" width="200px" />
 
 ## Persoona
 
@@ -50,7 +51,8 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 # Asiakasprofiili 3
 
-![](http://maxpixel.freegreatpicture.com/static/photo/1x/Adult-Character-Cartoon-Business-Businessman-1260380.jpg)
+
+<img src="http://maxpixel.freegreatpicture.com/static/photo/1x/Adult-Character-Cartoon-Business-Businessman-1260380.jpg" width="200px" />
 
 ### Persoona
 
@@ -75,8 +77,8 @@ Käytössä yleensä kannettava tietokone (PC)
 
 # Asiakasprofiili 4
 
-![](https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg)
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg" width="200px" />
 
 ### Persoona
 
@@ -99,7 +101,9 @@ Vehkeet kunnossa!
 
 # Asiakasprofiili 5
 
-![](https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png)
+
+<img src="https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png" width="200px" />
+
 
 ### Persoona
 
@@ -120,7 +124,7 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 # Asiakasprofiili 6
 
-![]()
+<img src="https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png" width="200px" />
 
 ### Persoona
 
