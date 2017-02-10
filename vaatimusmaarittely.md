@@ -55,7 +55,7 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 ## Asiakaspolku (Customer Journey)
 
-<img src="asiakaspolku.png" width="200px" />
+
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
