@@ -44,11 +44,13 @@ opiskelijan työhön, joka tarkoittaa opiskelijan ja 1. ohjaajan yhteistyötä l
 Ohjaaja 1
 Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan tarve opinnäytetyön ohjaajaksi. Viestin ohessa löytyy lisätietoa esimerkiksi siitä kenen opinnäytetyötä ohjataan ja opinnäytetyön aihe.
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät ja asiakasprofiilit
 
 
-## Sidosryhmäkuva (Stakeholder map)
 ![](https://i.imgur.com/P3rNawC.png)
+
+## Profiilit(https://github.com/ottoharju/TTOS0100-kurssi/wiki/Asiakasprofiilit)
+
 
 
 
