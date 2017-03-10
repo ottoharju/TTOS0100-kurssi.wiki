@@ -6,7 +6,7 @@
 
   * Tero Teräväinen
   * Tero on 25-vuotias insinööriopiskelija. 
-  * Hän opiskelee JAMKissa rakennusinsinööriksi. Tällä hetkellä Tero on työharjottelussa YIT:llä ja työstää samalla opinnäytetyötään. Rivitaloasunnossa  Keljossa puolisonsa Mian kanssa kanssa asuva Tero on monipuolinen liikkuja, joka tykkää erityisesti juoksusta.
+  * Hän opiskelee JAMKissa rakennusinsinööriksi. Tällä hetkellä Tero on työharjottelussa YIT:llä ja työstää samalla opinnäytetyötään. Rivitaloasunnossa  Keljossa puolisonsa Mian kanssa kanssa asuva Tero on monipuolinen liikkuja, joka tykkää erityisesti lenkkeilystä.
 
   * Arvo: Uskalikot, vaikuttajat
 
