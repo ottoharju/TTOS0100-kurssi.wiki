@@ -33,10 +33,11 @@ opiskelijan työhön, joka tarkoittaa opiskelijan ja 1. ohjaajan yhteistyötä l
 
 ### Vaatimusmäärittelytyön tilaaja
 
- 
+ Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
+ Otto Harju
 
 ## Asiakastarina
 
