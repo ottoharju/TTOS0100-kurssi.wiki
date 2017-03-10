@@ -1,138 +1,70 @@
 
-# Asiakasprofiili 1
+# Asiakasprofiili 1 (Vaikea opiskelija)
 
 
 <img src="https://cdn.pixabay.com/photo/2012/05/07/01/54/owl-47526_960_720.png" width="200px" />
 
   * Tero Teräväinen
-  * Tero on 25-vuotias insinööriopiskelija. 
-  * Hän opiskelee JAMKissa rakennusinsinööriksi. Tällä hetkellä Tero on työharjottelussa YIT:llä ja työstää samalla opinnäytetyötään. Rivitaloasunnossa  Keljossa puolisonsa Mian kanssa kanssa asuva Tero on monipuolinen liikkuja, joka tykkää erityisesti lenkkeilystä.
+  * Tero on 25-vuotias insinööriopiskelija. Hän opiskelee JAMKissa rakennusinsinööriksi. Opiskelijana Tero on varsin vaikea tapaus. Laiskuus on Teron valttikortti ja useimmiten palautettavat tehtävät eivät löydä tietä opettajan käsiin ennen palautuspäivää. Opinnot laahaavat pahasti jäljessä, eikä opinnäytetyökään ota valmistuakseen.
 
-  * Arvo: Uskalikot, vaikuttajat
-
-
-### Ryhmä/segmentti:
-
-Mahdollinen asiakas
-
-### Välineet ja vehkeet:
-
-Tero käyttää työssään monipuolisia rakennustyövälineitä. Kotona Terolla on Smart
+  * Arvot: Vapaa-aika
 
 
 
 # Asiakasprofiili 2
 
 
-<img src="https://cdn.pixabay.com/photo/2013/07/13/13/18/man-160788_960_720.png" width="200px" />
-
-## Persoona
-
-  * Tuomas Tamminen
-  * Tuomas on 36-vuotias lehtori Jyväskylän ammattikorkeakoulussa.
-
-  * Arvo: 
-
-### Ryhmä/segmentti:
+<img src="https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png" width="200px" />
 
 
+ * Matias Moilanen (Keskiverto opiskelija)
+
+ * Joonas pyrkii valmistumaan koulusta määräajassa, mutta pari kurssia olisi uusittava. Samoin opinnäytetyö tulisi   aloittaa, mutta Joonas ei tunnu saavan sitä aloitettua. Joonas tekee koulutehtävät ajallaan, mutta iltatyöt vaikuttavat opiskeluihin negatiivisesti. 
 
 
-
-### Välineet ja vehkeet:
-
-
-
-
+  * Arvot: Toimeentulo, työelämä
 
 
 # Asiakasprofiili 3
 
 
-<img src="http://maxpixel.freegreatpicture.com/static/photo/1x/Adult-Character-Cartoon-Business-Businessman-1260380.jpg" width="200px" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg" width="200px" />
 
-### Persoona
 
-Simo Selin
+ * Matias Moilanen (Helppo opiskelija)
 
-(OKM, ELY-keskus, KS-Liitto,…)
-Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
+ * Matias on jokaisen opettajan suosikkiopiskelija. Hän tekee työt ja tehtävät ajallaan huolellisesti, sekä panostaa hyviin arvosanoihin. Haaveena Matiaksella on siirtyä opiskeluiden jälkeen nopeasti työelämään.  
 
-Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
 
-### Arvot  
+  * Arvot: Kouluttautuminen
 
-Konservatiivinen, mutta kiinnostunut teknologiasta
-
-### Ryhmä/segmentti:
-
-Viranomainen
-
-### Välineet ja vehkeet:
-
-Käytössä yleensä kannettava tietokone (PC)
 
 # Asiakasprofiili 4
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Villainc.svg" width="200px" />
+<img src="https://cdn.pixabay.com/photo/2013/07/13/13/18/man-160788_960_720.png" width="200px" />
 
-### Persoona
+## Persoona
 
-Matias Moilanen
+  * Tuomas Tamminen (Ohjaaja)
+  * Tuomas on 36-vuotias lehtori Jyväskylän ammattikorkeakoulussa. Rennosta asenteestaan tunnettu Tuomas on opiskelijoiden      suosikkilehtori. Tuomas vaatii rennosta luonteestaan huolimatta opiskelijoiltaan sitoutumista opintoihin ja toimii ohjaajana opiskelijoiden opinnäytetöissä.  
 
-Matias on vuoden 2014 abiturientti Hän kirjoitti M:n paperit Lyseosta, minkä
-jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
-tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
-Arvo: uskalikko
+  * Arvot: Ura, koulutus
 
 
 
-### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-asiakas
-
-### Välineet ja vehkeet:
-
-Vehkeet kunnossa!
 
 # Asiakasprofiili 5
 
 
-<img src="https://cdn.pixabay.com/photo/2014/04/03/09/58/man-309487_960_720.png" width="200px" />
+<img src="http://maxpixel.freegreatpicture.com/static/photo/1x/Adult-Character-Cartoon-Business-Businessman-1260380.jpg" width="200px" />
 
 
-### Persoona
+* Simo Selin
 
-Maija Laatikka
-Maija on 34-vuotias 
-tilapalveluasiantuntija 
-Latopolis Oy tilapalvelu-
-yhtiössä. Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
-Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä-
+* Simo on 55 vuotias ja työskentelee Jyväskylän ammattikorkeakoulussa koulutusvastaavana. Tiukasta linjastaan tunnettu Simo, vaatii opiskelijoiltaan hyvää asennetta opiskeluun ja pyrkii saamaan JAMK:sta valmistuvia opiskelijoita mahdollisimman hyviin asemiin työelämässä.
 
-Arvo: Sijoittuu arvokeskiöön
 
-### Ryhmä/segmentti:
+  * Arvot: Asenne, koulutus
 
-Pet Capsule-hoitokotiyrittäjä ?
-
-### Välineet ja vehkeet:
-
-# Asiakasprofiili 6
-
-<img src="" width="200px" />
-
-### Persoona
-
-Kalervo Pulsu
-Kalervo on 72-vuotias eläkeläinen, joka harrastaa kalastusta ja on myös innokas metsämies.
-Metsästyskaverina Kalervolla on verikoira Keijo. Keijo mekkaloi luonteensa mukaisesti äänekkäästi hakkuen, joten sille on rakennettu äänieristetty häkki. Keijo on myös innokas järsimään ympäristöään. Kalervolla on todettu värisokeus, joka joissain tilanteissa hankaloittaa elämää.   
-
-### Ryhmä/segmentti:
-
-Mahdollinen Pet Capsule-käyttäjä
-
-### Välineet ja vehkeet:
-
-HoundDog-tutkapanta ja puhelin aplikaatio (Android)
