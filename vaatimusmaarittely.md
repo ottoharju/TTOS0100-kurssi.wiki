@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/esimerkki-asiakasprofiilit.md)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Asiakasprofiilit)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
