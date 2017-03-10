@@ -58,7 +58,7 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 ## Asiakaspolku (Customer Journey)
 
-![]()
+![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/asiakaspolku.jpg)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
