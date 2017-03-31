@@ -1,5 +1,5 @@
+## Salasanan resetointi / vaihto
 ### Testitapaus ID: TT2
-* Testitapaus 2: Kirjautuminen
 * Testitapauksen suunnittelija: Otto Harju
 * Testitapauksen hyväksyjä: Otto Harju
 
