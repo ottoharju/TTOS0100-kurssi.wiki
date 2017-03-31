@@ -49,7 +49,7 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 ![](https://i.imgur.com/P3rNawC.png)
 
-## Profiilit(https://github.com/ottoharju/TTOS0100-kurssi/wiki/Asiakasprofiilit)
+## Profiilit https://github.com/ottoharju/TTOS0100-kurssi/wiki/Asiakasprofiilit
 
 
 
@@ -152,7 +152,7 @@ https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Kielen vaihto] | | |
+| [Kielen vaihto] (https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | | |
 | [Arviointien tarkastelu] | | |
 | [Salasanan resetointi] | | |
 
