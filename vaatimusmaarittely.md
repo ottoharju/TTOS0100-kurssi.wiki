@@ -161,7 +161,7 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 
 ### Testitapaukset
 
-| Testi | Testin lähde |
+| Testi | Testin lähde | | 
 | :-: | :-: | :-: |
 | [Testitapaus 1](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-1) | [Ominaisuus 1](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) |
 | [Testitapaus 2](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-2) | [Ominaisuus 2](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | 
