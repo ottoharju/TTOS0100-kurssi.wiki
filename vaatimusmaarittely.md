@@ -62,7 +62,7 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 ## Tarttumapintakuvaus
 
-![]()
+![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/Näyttökuva%202017-03-31%20kello%2017.29.00.png)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
