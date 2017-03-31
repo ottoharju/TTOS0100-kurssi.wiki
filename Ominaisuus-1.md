@@ -17,4 +17,4 @@ Ominaisuuden vastuuhenkilö: Otto Harju
 
 
 ### Status
-Hyväksytty
+* Hyväksytty
