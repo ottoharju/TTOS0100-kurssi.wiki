@@ -152,8 +152,8 @@ https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Kielen vaihto](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | | |
-| [Arviointien tarkastelu] | | |
-| [Salasanan resetointi] | | |
+| [Salasanan resetointi](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | | |
+| [Arvioinnin valmistumisen ilmoitus](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-3) | | |
 
 
 
