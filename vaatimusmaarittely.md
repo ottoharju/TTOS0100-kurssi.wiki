@@ -152,8 +152,9 @@ https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Opinnäytetöiden tallennus palveluun] | | |
-| [Töiden arviointi ja arvostelu palvelussa] | | |
+| [Kielen vaihto] | | |
+| [Arviointien tarkastelu] | | |
+| [Salasanan resetointi] | | |
 
 
 
