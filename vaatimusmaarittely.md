@@ -64,7 +64,14 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 ![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/Näyttökuva%202017-03-31%20kello%2017.29.00.png)
 
 
-## Palveluun liittyvät toiminnalliset vaatimukset
+
+## Yleiset käyttötapaukset
+
+
+![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/kauttotapaukset.png)
+
+
+ ## Palveluun liittyvät toiminnalliset vaatimukset
 
 
 
@@ -74,16 +81,6 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 | GEN02 | Palveluun kirjaudutaan koulun antamilla tunnuksilla | Ominaisuudet | Otto Harju | 
 | GEN03 | Opiskelija voi vaihtaa salasanansa palvelussa | Ominaisuudet | Otto Harju |  
 | GEN04 | Koulutusvastaava / työntilaaja voi tarkastella keskeneräistä työtä palvelussa | Ominaisuudet | Otto Harju | 
-
-
-
-## Yleiset käyttötapaukset
-
-
-![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/kauttotapaukset.png)
-
-
- 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
