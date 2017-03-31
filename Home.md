@@ -9,7 +9,7 @@
 
 * Slack: ottoharju / GitHub: ottoharju
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn (Opinnäytetyön arviointityökalu](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn
 
 
 
