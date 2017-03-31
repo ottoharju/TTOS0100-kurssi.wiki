@@ -48,7 +48,7 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 
 ![](https://i.imgur.com/P3rNawC.png)
 
-## Profiilit https://github.com/ottoharju/TTOS0100-kurssi/wiki/Asiakasprofiilit
+### [Profiilit](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Asiakasprofiilit)
 
 
 
