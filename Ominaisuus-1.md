@@ -1,6 +1,6 @@
-Kielen vaihto
+# Kielen vaihto
 
-# Ominaisuuden vastuuhenkilö: Otto Harju
+Ominaisuuden vastuuhenkilö: Otto Harju
 
 
 Kuvaus
@@ -8,13 +8,13 @@ Kuvaus
 Käyttäjän on mahdollista vaihtaa kieltä palvelun monipuolisuuden takia.
 
 Ominaisuuteen liittyvät rajaukset
-# Mahdolliset kielet: Suomi, Englanti ja Ruotsi
+Mahdolliset kielet: Suomi, Englanti ja Ruotsi
 
 
 Testauksessa huomioitavaa:
 
-# Kielen vaihtuminen oikeasti, myös tekstin
+Kielen vaihtuminen oikeasti, myös tekstin
 
 
 Status
-# Hyväksytty
+Hyväksytty
