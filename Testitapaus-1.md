@@ -38,4 +38,5 @@ Aloitetaan testi kirjautumissivulta.
 
 ### Testin tulos
 Hyväksytty: Kieli vaihtuu valitun kielen mukaan.
+
 Hylätty: Kieli ei vaihdu tai sivuilla on sekalaisesti eri kieliä.
