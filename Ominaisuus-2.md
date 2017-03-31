@@ -11,7 +11,7 @@ Ominaisuuden vastuuhenkilö: Otto Harju
 * Salasana on mahdollista nollata uudestaan vähintään viiden minuutin päästä.
 
 ### Käyttötapaus
-Opiskelija ei muista salasanaansa ja haluaa vahvistaa salasanan vaihdon sähköpostin kautta.
+* Opiskelija ei muista salasanaansa ja haluaa vahvistaa salasanan vaihdon sähköpostin kautta.
 
 ### Testauksessa huomioitavaa:
 
