@@ -41,8 +41,7 @@ opiskelijan työhön, joka tarkoittaa opiskelijan ja 1. ohjaajan yhteistyötä l
 
 ## Asiakastarina
 
-Ohjaaja 1
-Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan tarve opinnäytetyön ohjaajaksi. Viestin ohessa löytyy lisätietoa esimerkiksi siitä kenen opinnäytetyötä ohjataan ja opinnäytetyön aihe.
+Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten hän kirjautuu opinnäytetyön arviointityökalu -palveluun. Ossi kirjautuu sisään palveluun omilla opiskelijatunnuksillaan ja valitsee "Palauta opinnäytetyö". Palvelu tarjoaa Ossille mahdollisuuden palauttaa työnsä pilvipalvelusta tai paikalliselta asemalta. Tämän jälkeen palvelu lataa työn palvelimelle, jonka jälkeen Ossi tekee itse-arvion työstään. Ossi palauttaa itse-arvionsa. Ossin työ on nyt ladattu palvelimelle, josta arvioijat pääsevät sen lukemaan ja arvostelemaan.
 
 ## Sidosryhmät ja asiakasprofiilit
 
