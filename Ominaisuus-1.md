@@ -3,18 +3,18 @@
 Ominaisuuden vastuuhenkilö: Otto Harju
 
 
-Kuvaus
+### Kuvaus
 
-Käyttäjän on mahdollista vaihtaa kieltä palvelun monipuolisuuden takia.
+* Käyttäjän on mahdollista vaihtaa kieltä palvelun monipuolisuuden takia.
 
-Ominaisuuteen liittyvät rajaukset
-Mahdolliset kielet: Suomi, Englanti ja Ruotsi
-
-
-Testauksessa huomioitavaa:
-
-Kielen vaihtuminen oikeasti, myös tekstin
+### Ominaisuuteen liittyvät rajaukset
+* Mahdolliset kielet: Suomi, Englanti ja Ruotsi
 
 
-Status
+### Testauksessa huomioitavaa:
+
+* Kielen vaihtuminen oikeasti, myös tekstin
+
+
+### Status
 Hyväksytty
