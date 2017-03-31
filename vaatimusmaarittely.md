@@ -142,8 +142,7 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 
 ![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/mockup.png)
 
-* Linkki prototyyppiin
-https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1490971967806
+* [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1490971967806)
 
 
 
@@ -151,11 +150,11 @@ https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1
 
 
 
-| Ominaisuus | Prioriteetti |
+| Ominaisuus | Prioriteetti | |
 | :-: | :-: | :-: |
-| [Kielen vaihto](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | Korkea |
-| [Salasanan resetointi](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | Korkea |
-| [Arvioinnin valmistumisen ilmoitus](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-3) | Korkea |
+| [Kielen vaihto](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | Korkea | |
+| [Salasanan resetointi](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | Korkea | |
+| [Arvioinnin valmistumisen ilmoitus](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-3) | Korkea | |
 
 
 
