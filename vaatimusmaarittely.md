@@ -72,6 +72,7 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 
 
 [Käyttötapaus 1](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Käyttötapaus-1)
+
 [Käyttötapaus 2](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Käyttötapaus-2)
 
 
