@@ -133,8 +133,8 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Verkkosivuston skaalautuvuus | Käytettävyys | Otto Harju | 
-| REQ002 | Sivuston värit käyttäjäystävälliset ja neutraalit | Käytettävyys | Kuka vastaa | 
-| REQ003 | Palvelua päivitetään/huolletaan säännöllisesti | Käytettävyys | Kuka vastaa | 
+| REQ002 | Sivuston värit käyttäjäystävälliset ja neutraalit | Käytettävyys | Otto Harju | 
+| REQ003 | Palvelua päivitetään/huolletaan säännöllisesti | Käytettävyys | Otto Harju | 
  
 
 
@@ -147,15 +147,15 @@ https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1
 
 
 
-## Tärkeimmät tunnistetut ominaisuudet (Features)
+## Tärkeimmät tunnistetut ominaisuudet
 
 
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Ominaisuus | Prioriteetti |
 | :-: | :-: | :-: |
-| [Kielen vaihto](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | | |
-| [Salasanan resetointi](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | | |
-| [Arvioinnin valmistumisen ilmoitus](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-3) | | |
+| [Kielen vaihto](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | Korkea |
+| [Salasanan resetointi](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | Korkea |
+| [Arvioinnin valmistumisen ilmoitus](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-3) | Korkea |
 
 
 
