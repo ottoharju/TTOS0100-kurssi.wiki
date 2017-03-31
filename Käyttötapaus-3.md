@@ -1,12 +1,11 @@
 # Opinnäytetyön lähetys palveluun
 
-Opiskelija lähettää valmiin opinnäytetyönsä palveluun, jolloin arvioivat henkilöt pääsevät arvioimaan osuutensa työstä.
+* Opiskelija lähettää valmiin opinnäytetyönsä palveluun, jolloin arvioivat henkilöt pääsevät arvioimaan osuutensa työstä.
 
 
 ### Laatija
 
 * Otto Harju
-* Opinnäytetyön lähetys palveluun
 
 ## Esitiedot / Ehdot
 * Opiskelijan opinnäytetyö on valmis ja palautettu arviointipalveluun.
