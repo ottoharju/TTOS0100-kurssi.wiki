@@ -159,61 +159,12 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 
 
 
+### Testitapaukset
 
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
+| Testi | Testin lähde | |
+| :-: | :-: | :-: |
+| [Testitapaus 1](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) | |
+| [Testitapaus 2](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | | 
 
 
 ### Dokumentit, standardit ja lähteet
