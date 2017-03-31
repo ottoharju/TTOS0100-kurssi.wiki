@@ -10,6 +10,9 @@ Ominaisuuden vastuuhenkilö: Otto Harju
 ### Ominaisuuteen liittyvät rajaukset
 * Mahdolliset kielet: Suomi, Englanti ja Ruotsi
 
+### Käyttötapaus
+Työntilaaja on yksi arvioijista ja on olemassa mahdollisuus, että hän ei välttämättä puhu suomea, tällöin palvelun on hyvä tukea myös muita kieliä.
+
 
 ### Testauksessa huomioitavaa:
 
