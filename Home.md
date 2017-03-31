@@ -9,8 +9,7 @@
 
 * Slack: ottoharju / GitHub: ottoharju
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn] (vaatimusmäärittely)
-
+* [Linkki vaatimusmäärittelyyn] (https://github.com/ottoharju/TTOS0100-kurssi/wiki/vaatimusmaarittely)
 
 
 
