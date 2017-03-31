@@ -77,7 +77,7 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 
 
 
-## Yleiset käyttötapaukset (General Use Cases)
+## Yleiset käyttötapaukset
 
 
 ![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/kauttotapaukset.png)
