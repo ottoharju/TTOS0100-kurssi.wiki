@@ -179,4 +179,3 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 - | 
 | - | -  | - | 
 | - | -  | - | 
-| - | -  | - | 
