@@ -56,22 +56,21 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku
 
 ![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/asiakaspolku.jpg)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GEN01 | Palvelun täytyy toimia englannin ja ruotsin kielellä | Ominaisuudet | Otto Harju | 
+| GEN02 | Palveluun kirjaudutaan koulun antamilla tunnuksilla | Ominaisuudet | Otto Harju | 
+| GEN03 | Opiskelija voi vaihtaa salasanansa palvelussa | Ominaisuudet | Otto Harju |  
+| GEN04 | Koulutusvastaava / työntilaaja voi tarkastella keskeneräistä työtä palvelussa | Ominaisuudet | Otto Harju | 
 
 
 
@@ -81,56 +80,46 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+ 
+
+
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| NOF001 | Palvelun tulee tukea mobiililaitteita | Muut vaatimukset | Otto Harju | 
+| NOF002 | Samat ominaisuudet tulee olla myös mobiililaitteita käytettäessä kuin tietokoneellakin | Muut vaatimukset | Otto Harju | 
+| NOF003 | Suosituimpien selaimien tuki | Muut vaatimukset | Otto Harju | 
+
+
+### Suorituskyky
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| PE001 | Palvelun tulee kestää vähintään 100 opinnäytetyön lataus samalla hetkellä  | Suorituskyky | Otto Harju | 
+| PE002 | Palvelun tulee tukea vähintään 200 samanaikaista käyttäjää | Suorituskyky | Otto Harju | 
 
-
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
-
-
-### Suorituskyky? (Performance)
+### Luotettavuus
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
+| REQ001 | Palvelun käyttö vain sisäänkirjautumisella | Luotettavuus | Otto Harju | 
+| REQ002 | Varmuuskopiointi koulun palvelimelle säännöllisin väliajoin, esim, viikoittain. | Luotettavuus | Otto Harju | 
 
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
+### Tietoturva
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| IS001 | HTTPS -tuki | Tietoturva | Otto Harju | 
+| IS002 | 5. kirjautumisyritystä, jonka jälkeen varmistettava oikeellisuus s-postilla | Tietoturva | Otto Harju | 
+ 
 
 ### Käytettävyys
 
@@ -138,11 +127,10 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ001 | Verkkosivuston skaalautuvuus | Käytettävyys | Otto Harju | 
+| REQ002 | Sivuston värit käyttäjäystävälliset ja neutraalit | Käytettävyys | Kuka vastaa | 
+| REQ003 | Palvelua päivitetään/huolletaan säännöllisesti | Käytettävyys | Kuka vastaa | 
+ 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -237,5 +225,4 @@ ER-kaavio
 | - | -  | - | 
 | - | -  | - | 
 | - | -  | - | 
-
 
