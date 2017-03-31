@@ -166,6 +166,10 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 | [Testitapaus 1](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-1) | [Ominaisuus 1](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-1) |
 | [Testitapaus 2](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-2) | [Ominaisuus 2](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-2) | 
 | [Testitapaus 3](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-3) | [Ominaisuus 3](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Ominaisuus-3) | 
+| [Testitapaus 4](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-4) | | 
+| [Testitapaus 5](https://github.com/ottoharju/TTOS0100-kurssi/wiki/Testitapaus-4) | | 
+
+
 
 
 
