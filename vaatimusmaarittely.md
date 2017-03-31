@@ -141,8 +141,8 @@ Ohjaajalle tulee sähköpostia koulutusvastaavalta, jossa ilmoitetaan ohjaajan t
 
 ![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/mockup.png)
 
-* [Linkki prototyyppiin]
-(https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1490971967806)
+* Linkki prototyyppiin
+https://www.fluidui.com/editor/live/preview/p_5MFIr4WTGVdV6Hm2B7xrTJ0Q9JTPovez.1490971967806
 
 
 
