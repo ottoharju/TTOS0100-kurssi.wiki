@@ -16,7 +16,7 @@ Työntilaaja on yksi arvioijista ja on olemassa mahdollisuus, että hän ei väl
 
 ### Testauksessa huomioitavaa:
 
-* Kielen vaihtuminen oikeasti, myös tekstin
+* Kielen vaihtuminen
 
 
 ### Status
