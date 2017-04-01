@@ -138,7 +138,7 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
  
 
 
-## Palvelu MockUp-prototyyppi
+## Palvelun MockUp-prototyyppi
 
 ![](https://github.com/ottoharju/TTOS0100-kurssi/blob/master/mockup.png)
 
