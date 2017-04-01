@@ -86,6 +86,8 @@ Opiskelija Ossi on valmis palauttamaan opinnäytetyönsä arvioitavaksi, joten h
 | GEN02 | Palveluun kirjaudutaan koulun antamilla tunnuksilla | Ominaisuudet | Otto Harju | 
 | GEN03 | Opiskelija voi vaihtaa salasanansa palvelussa | Ominaisuudet | Otto Harju |  
 | GEN04 | Koulutusvastaava / työntilaaja voi tarkastella keskeneräistä työtä palvelussa | Ominaisuudet | Otto Harju | 
+| GEN05 | Palvelu vaatii sisäänkirjautumisen. |  Ominaisuudet | Otto Harju | 
+| Gen06 | Palveli kirjaa käyttäjän automaattisesti ulos, jos hän ei ole ollut aktiivinen 30min | Ominaisuudet | Otto Harju | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
